@@ -1,6 +1,356 @@
 [
   {
     "author": "Introdructor",
+    "name": "After the Rain",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/after-the-rain-1798067131569449.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/after-the-rain-1798067131569449.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Becoming",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/becoming-1798067131569451.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/becoming-1798067131569451.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Beneath the Surface",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/beneath-the-surface-1798067131569453.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/beneath-the-surface-1798067131569453.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Cloud Sea",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/cloud-sea-1798067131569454.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/cloud-sea-1798067131569454.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Devotion",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/devotion-1798067131569456.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/devotion-1798067131569456.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Endurance",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/endurance-1798067131569456.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/endurance-1798067131569456.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Fleeting Beauty",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/fleeting-beauty-1798067131569458.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/fleeting-beauty-1798067131569458.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Harmony",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/harmony-1798067131569459.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/harmony-1798067131569459.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Lavender Fields",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/lavender-fields-1798067131569460.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/lavender-fields-1798067131569460.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Misty Peaks",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/misty-peaks-1798067131569462.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/misty-peaks-1798067131569462.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "One Step at a Time",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/one-step-at-a-time-1798067131569464.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/one-step-at-a-time-1798067131569464.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Open Door",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/open-door-1798067131569465.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/open-door-1798067131569465.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Paper Wishes",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/paper-wishes-1798067131569466.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/paper-wishes-1798067131569466.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Patience",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/patience-1798067131569467.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/patience-1798067131569467.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Pure Heart",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/pure-heart-1798067131569468.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/pure-heart-1798067131569468.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Quiet Place",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/quiet-place-1798067131569469.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/quiet-place-1798067131569469.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Quiet Walk",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/quiet-walk-1798067131569471.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/quiet-walk-1798067131569471.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Shoreline",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/shoreline-1798067131569472.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/shoreline-1798067131569472.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Simple Joys",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/simple-joys-1798067131569473.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/simple-joys-1798067131569473.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Wisteria",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/wisteria-1798067131569473.png",
+    "collections": "Pastellic",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/wisteria-1798067131569473.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Bloom",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/bloom-1798066904718763.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/bloom-1798066904718763.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Daydream",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/daydream-1798066904718766.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/daydream-1798066904718766.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "First Light",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/first-light-1798066904718769.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/first-light-1798066904718769.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Golden Hour",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/golden-hour-1798066904718770.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/golden-hour-1798066904718770.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Halo",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/halo-1798066904718772.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/halo-1798066904718772.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Hope",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/hope-1798066904718772.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/hope-1798066904718772.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Perspective",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/perspective-1798066904718773.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/perspective-1798066904718773.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Quiet Mind",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/quiet-mind-1798066904718776.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/quiet-mind-1798066904718776.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Ripple",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/ripple-1798066904718777.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/ripple-1798066904718777.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Silk",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/silk-1798066904718777.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/silk-1798066904718777.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Threshold",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/threshold-1798066904718779.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/threshold-1798066904718779.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Tides",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tides-1798066904718779.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tides-1798066904718779.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Totality",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/totality-1798066904718780.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/totality-1798066904718780.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Two Souls",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/two-souls-1798066904718781.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/two-souls-1798066904718781.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Veil",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/veil-1798066904718782.png",
+    "collections": "Gradients",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/veil-1798066904718782.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Balance",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/balance-1798066904718783.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/balance-1798066904718783.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Coming Home",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/coming-home-1798066904718785.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/coming-home-1798066904718785.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Crossing",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/crossing-1798066904718786.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/crossing-1798066904718786.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Every Phase",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/every-phase-1798066904718787.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/every-phase-1798066904718787.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Guiding Light",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/guiding-light-1798066904718788.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/guiding-light-1798066904718788.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Imperfect",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/imperfect-1798066904718789.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/imperfect-1798066904718789.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Let Go",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/let-go-1798066904718790.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/let-go-1798066904718790.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "New Beginning",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/new-beginning-1798066904718792.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/new-beginning-1798066904718792.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Own Path",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/own-path-1798066904718794.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/own-path-1798066904718794.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Resilience",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/resilience-1798066904718795.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/resilience-1798066904718795.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Road Ahead",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/road-ahead-1798066904718796.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/road-ahead-1798066904718796.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Rooted",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/rooted-1798066904718796.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/rooted-1798066904718796.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Stillness",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/stillness-1798066904718797.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/stillness-1798066904718797.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Summit",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/summit-1798066904718798.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/summit-1798066904718798.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Together",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/together-1798066904718799.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/together-1798066904718799.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "Snap",
     "url": "https://raw.githubusercontent.com/ykextrovert260/wallyce/main/image_picker6764260614249210325.png",
     "collections": "Minimals",
